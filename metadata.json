@@ -1,0 +1,6 @@
+{
+  "name": "Papelería Los Útiles de Amaranta",
+  "description": "Catálogo online de útiles escolares, artículos de oficina, arte, cacharrería y servicios de impresión en Caicedonia, Valle del Cauca, con envíos a toda Colombia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
